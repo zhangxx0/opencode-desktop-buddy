@@ -1,5 +1,7 @@
 # OpenCode BLE Buddy
 
+中文 | [English](README.md)
+
 通过 BLE 将 OpenCode 会话状态桥接到 ESP32 硬件（Movecall Moji 2.0 / ESP32-C5），实现桌面状态一览显示。
 
 ```

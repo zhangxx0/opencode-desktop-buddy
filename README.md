@@ -1,5 +1,7 @@
 # OpenCode BLE Buddy
 
+[中文](README_zh.md) | English
+
 Bridge OpenCode session state to ESP32 hardware (Movecall Moji 2.0 / ESP32-C5) over BLE for an at-a-glance status display.
 
 ```

@@ -1,0 +1,9 @@
+{
+  "name": "opencode-ble-buddy",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "bun run --filter '*' build",
+    "test": "bun test"
+  }
+}

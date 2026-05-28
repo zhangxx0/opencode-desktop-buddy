@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output (tsc outputs to dist/)
+dist/
+
+# ESP-IDF build artifacts and upstream clone
+firmware/xiaozhi-esp32/
+
+# Lock files
+*.lock
+!bun.lockb
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Stale tsc output in src (should only exist in dist/)
+pc/packages/*/src/**/*.js
+pc/packages/*/src/**/*.d.ts
